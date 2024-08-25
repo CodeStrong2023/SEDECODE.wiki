@@ -3,9 +3,8 @@
 <a href="https://nodejs.org/"><img src="https://i0.wp.com/softonitg.com/wp-content/uploads/2024/02/node-js-seeklogo-1.png?w=836&ssl=1g" alt="Node.js" width="150" height="150"></a>
 
 </div>
+
 -----------------------------------------------------------------------------------------------------------------------------------
-
-
 1. [SEMANA 1]
 
 <details>
