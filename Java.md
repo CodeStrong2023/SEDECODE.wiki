@@ -1,3 +1,12 @@
+
+
+<div align="center">
+
+<a href="https://www.java.com/"><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/java_original_wordmark_logo_icon_146459.png" alt="Java" width="150" height="150"></a>
+
+</div>
+
+-----------------------------------------------------------------------------------------------------------------------------------
 1. [SEMANA 1 - SISTEMA ESTUDIANTES](https://github.com/CodeStrong2023/SEDECODE)
 
 <details>
